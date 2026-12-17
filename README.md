@@ -180,7 +180,7 @@ and ball grid arrays (BGAs).
 
 ### Layout Tools
 
-- [Cherry Blossom](https://github.com/cherryblossomhq/pcb-editor) - Open source (AGPL-3.0), AI-native schematic and PCB editor in the browser or as a desktop app. An AI assistant can draft the schematic and place and route the board while you see, edit or roll back every change. Opens and exports KiCad projects.
+- [Cherry Blossom](https://github.com/cherryblossomhq/pcb-editor) - Open source (AGPL-3.0) AI PCB design editor for schematics and boards, in the browser or as a desktop app. An AI assistant can draft the schematic and place and route the board while you see, edit or roll back every change. Opens and exports KiCad projects.
 
 - [Laksen/kicad-bga-tools](https://github.com/Laksen/kicad-bga-tools) - A script to generate via fanouts for BGA components on a board.
 
