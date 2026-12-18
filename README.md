@@ -227,6 +227,8 @@ with lists to make tweaking pads for stencil creation easier. Functions include 
 
 - [eda-agent](https://github.com/salitronic/eda-agent) - Open-source MCP server that lets an AI assistant work on a live KiCad session (Altium and EasyEDA Pro backends too): read the open design, answer questions about it, run reviews and audits, and edit schematic and board while you watch. Apache-2.0. ![](https://img.shields.io/badge/V9-%20KiCad-green)
 
+- [Calligraphy KiCad Plugin](https://github.com/calligraphysystems/calligraphy-kicad-plugin) - Action plugin for automated multi-layer PCB routing, differential-pair length tuning, and native KiCad DRC verification. ![](https://img.shields.io/badge/V9-%20KiCad-green)
+
 ### 3d Model tools
 
 - [KiCad StepUp](https://github.com/easyw/kicadStepUpMod/) - A FreeCAD Workbench for collaborative electrical + mechanical design which allows:
