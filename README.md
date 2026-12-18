@@ -225,6 +225,10 @@ with lists to make tweaking pads for stencil creation easier. Functions include 
 
 - [NCCM](https://github.com/Mage-Control-Systems-Ltd/NCCM) - Net Class Clearance Matrix for KiCad. Used to generate custom rules for clearances between net classes through a matrix GUI. ![](https://img.shields.io/badge/V9-KiCad-red)
 
+- [eda-agent](https://github.com/salitronic/eda-agent) - Open-source MCP server that lets an AI assistant work on a live KiCad session (Altium and EasyEDA Pro backends too): read the open design, answer questions about it, run reviews and audits, and edit schematic and board while you watch. Apache-2.0. ![](https://img.shields.io/badge/V9-%20KiCad-green)
+
+- [Calligraphy KiCad Plugin](https://github.com/calligraphysystems/calligraphy-kicad-plugin) - Action plugin for automated multi-layer PCB routing, differential-pair length tuning, and native KiCad DRC verification. ![](https://img.shields.io/badge/V9-%20KiCad-green)
+
 ### 3d Model tools
 
 - [KiCad StepUp](https://github.com/easyw/kicadStepUpMod/) - A FreeCAD Workbench for collaborative electrical + mechanical design which allows:
@@ -264,6 +268,8 @@ with lists to make tweaking pads for stencil creation easier. Functions include 
 - [KiCAD Test Points](https://github.com/snhobbs/kicad-testpoints) CLI to create test-point reports for making bed-of-nails jigs. Allows any pad to be set as a testpoint. Reports are generated in the [JigsApp](https://www.thejigsapp.com) format. Also available as a [PCM plugin](https://github.com/TheJigsApp/kicad-testpoints-pcm). ![](https://img.shields.io/badge/V8-%20KiCad-blue)
 
 - [PCBA Partner Fabrication Toolkit](https://github.com/pcbapartner/pcba-fabrication-toolkit) Plugin that exports a Gerber/drill ZIP, a grouped BOM and a placement CSV from the saved KiCad project, plus a pre-flight report on missing manufacturer fields, a missing board outline and BOM/placement differences. Runs locally with no uploads. Testing release, validated on KiCad 10.0.6 for macOS. ![](https://img.shields.io/badge/V10-%20KiCad-blue)
+
+- [Salitronic Gerber Analyzer](https://salitronic.com/gerber_analyzer) - Browser-based viewer for checking your KiCad fabrication output before ordering. Reads Gerber, ODB++ and IPC-2581; shows each layer and the assembled board; runs a DRC, a layer diff and a pick-and-place view. No install or sign-up.
 
 ## Version Control Tools
 
