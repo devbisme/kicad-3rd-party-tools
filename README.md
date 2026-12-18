@@ -4,10 +4,7 @@
 [KiCad](http://kicad.org/) open-source electronics design
 automation suite.
 
-* Please read the [contribution guidelines](contributing.md) before adding a tool to the list.
-* **If you find a tool that no longer works with KiCad, please enter an [issue report](https://github.com/devbisme/kicad-3rd-party-tools/issues/new?assignees=&labels=&template=external-tool-malfunction-report.md&title=%5BExternal+tool+malfunction%5D).**
-* Depending upon the version of KiCad your tool supports, please add the appropriate badges at the end of your entry: ![](https://img.shields.io/badge/V5-%20KiCad-red) ![](https://img.shields.io/badge/V6-%20KiCad-blue)
-![](https://img.shields.io/badge/V7-%20KiCad-green)
+**I've archived this repository. No new submissions will be accepted. Thanks to all who participated!**
 
 **NOTE:** The entries on this page were contributed by the originators/maintainers of these tools. As such, the list is going to be incomplete.
 Go [here](https://devbisme.github.io/RepoRecon/?topic=kicad&filter=(d%3Autilit%20%7C%7C%20d%3Aplugin)%20%26%26%20!re%3Aawesom%20%26%26%20!re%3Astar&sort=pushed:desc) for a larger table
